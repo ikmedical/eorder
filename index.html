@@ -16,5 +16,9 @@
     src="https://script.google.com/macros/s/AKfycbwqv_SWmPG-Souca-oRFvYxD-ccKNRZtNR91LmBY42d8OtsiPXN-Iqt-hyrVBA9ErcP/exec"
     allow="clipboard-write"></iframe>
   <div class="fallback">화면이 안 보이면 <a href="https://script.google.com/macros/s/AKfycbwqv_SWmPG-Souca-oRFvYxD-ccKNRZtNR91LmBY42d8OtsiPXN-Iqt-hyrVBA9ErcP/exec">여기를 눌러 주세요</a></div>
+  <script>
+    // eorder.ikmedicare.com/?page=admin 으로 들어와도 관리자 화면 열기
+    if (new URLSearchParams(location.search).get('page') === 'admin') location.replace('/admin/');
+  </script>
 </body>
 </html>
